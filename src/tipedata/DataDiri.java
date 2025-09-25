@@ -1,6 +1,6 @@
 package modul1.tipedata;
 
-public class DataDirigit  {
+public class DataDiri  {
     public static void main(String[] args) {
         String sapaan, namaLengkap, domisili, programStudi, fakultas;
         int umur, tahunMasuk;
